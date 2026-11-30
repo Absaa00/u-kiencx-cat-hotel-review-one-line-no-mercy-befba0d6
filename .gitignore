@@ -1,0 +1,6 @@
+# cat-hotel entry: keep the repo clean of local-only artefacts
+__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+.pytest_cache/
